@@ -1,0 +1,3 @@
+schema: spec-driven
+created: 2026-12-23
+goal: 用户打开记一笔弹窗后，按 Escape 键可关闭弹窗且不提交表单，与现有取消按钮行为一致
